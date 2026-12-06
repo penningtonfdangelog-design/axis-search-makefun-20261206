@@ -1,0 +1,6 @@
+advanced.mjs is the standalone JS build of the relevant parts of
+https://github.com/MrDenzzz/cube-solver, commit 950fa93285640b2e64431a74186513f31d43b613
+(MIT, copyright 2026 Denis; see ADVANCED-LICENSE).
+Axis Search modifies the tables to keep distances exact within eight moves
+and use a lower bound otherwise, removes wall-clock use, and applies fixed
+search-node budgets. The entry also independently replays all candidates.
